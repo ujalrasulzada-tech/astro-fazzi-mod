@@ -37,7 +37,7 @@ public class AstroFazziMod implements ModInitializer {
         EntityType.Builder.create(AfBotEntity::new, SpawnGroup.CREATURE).dimensions(0.6f, 1.8f).build()
     );
 
-    private static final String GROQ_KEY = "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";
+    private static final String GROQ_KEY = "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";
     private static final Map<Integer, UUID> BOTS = new LinkedHashMap<>();
     private static final Map<Integer, List<ItemStack>> INV = new HashMap<>();
     private static String mode = "FOLLOW";
@@ -161,7 +161,7 @@ public class AstroFazziMod implements ModInitializer {
             JsonObject m2 = new JsonObject(); m2.addProperty("role", "user"); m2.addProperty("content", userMsg); msgs.add(m2);
             body.add("messages", msgs);
 
-            HttpRequest req = HttpRequest.newBuilder().uri(URI.create("https://groq.com"))
+            HttpRequest req = HttpRequest.newBuilder().uri(URI.create("https://api.groq.com/openai/v1/chat/completions"))
                 .header("Authorization", "Bearer " + GROQ_KEY).header("Content-Type", "application/json")
                 .POST(HttpRequest.BodyPublishers.ofString(body.toString())).build();
 
