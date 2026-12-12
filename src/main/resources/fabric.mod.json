@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "astrofazzi",
+  "version": "${version}",
+  "name": "astro_fazzi_yekəbaşları",
+  "description": "Ucal Master AI Chat, Radar və Klon Ordusu Modu (1.21.1 Fabric)",
+  "authors": ["Ucal Master"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.ucal.astrofazzi.AstroFazziMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
